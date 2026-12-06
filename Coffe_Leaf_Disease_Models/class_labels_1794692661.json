@@ -1,0 +1,18 @@
+{
+    "classes": [
+        "Diseased",
+        "Health"
+    ],
+    "class_to_idx": {
+        "Diseased": 0,
+        "Health": 1
+    },
+    "idx_to_class": {
+        "0": "Diseased",
+        "1": "Health"
+    },
+    "img_size": [
+        224,
+        224
+    ]
+}
